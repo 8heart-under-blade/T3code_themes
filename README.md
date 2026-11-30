@@ -8,6 +8,16 @@ A collection of custom themes for [T3 Code](https://github.com/pingdotgg/t3code)
 | --- | --- | --- |
 | [Event Horizon · Stipple](themes/retro-bh-stipple/) | Dark | [Theme JSON](themes/retro-bh-stipple/retro-bh-stipple.json) |
 
+### Event Horizon · Stipple preview
+
+![Sample T3 Code workspace with olive controls and a stippled black-hole backdrop](themes/retro-bh-stipple/screenshots/preview.png)
+
+*Illustrative workspace rendered with the theme’s palette and custom CSS.*
+
+![Mock T3 Code orchestration with two completed subagents and the viewport review open alongside the parent thread](themes/retro-bh-stipple/screenshots/orchestration.png)
+
+*Split-pane preview of a mock orchestration run.*
+
 ## Install a theme
 
 1. Download the theme JSON from the catalog.
@@ -25,7 +35,10 @@ See the [T3 Code appearance docs](https://github.com/pingdotgg/t3code/blob/main/
 └── themes/
     └── retro-bh-stipple/
         ├── README.md
-        └── retro-bh-stipple.json
+        ├── retro-bh-stipple.json
+        └── screenshots/
+            ├── orchestration.png
+            └── preview.png
 ```
 
 Each theme lives in its own folder. Keep optional screenshots in a `screenshots/` subfolder. See [CONTRIBUTING.md](CONTRIBUTING.md) to add a theme.
